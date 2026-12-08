@@ -1,5 +1,3 @@
-# How it works
-
 ## Why fast belts usually break
 
 Satisfactory spaces items 120 cm apart on a belt, so a belt's speed in items a minute is fixed by how far it moves each frame. The game moves belt items once per factory tick, and its belt code expects an item to move only a fraction of a slot per tick. A vanilla Mk.6 at 60 fps moves items about 40 cm per tick.
